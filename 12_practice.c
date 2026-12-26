@@ -1,0 +1,15 @@
+// sum of positive numbers only among 15 numbers
+
+#include<stdio.h>
+int main(){
+    int n , i , sum = 0 ;
+    for(i=0;i<15;i++){
+        printf("Enter a Integer :");
+        scanf("%d",&n);
+        if(n<0)
+        continue;
+        sum = sum + n;
+      }
+    printf("Sum of Positive integers is %d",sum);
+return 0 ;
+}
